@@ -75,13 +75,13 @@ rather than treating them as black boxes.
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=LueWasHere&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
 
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark&hide_border=true" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LueWasHere&layout=compact&theme=github_dark&hide_border=true" />
 
-<img width="75%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=github-dark-blue&hide_border=true" />
+<img width="75%" src="https://streak-stats.demolab.com?user=LueWasHere&theme=github-dark-blue&hide_border=true" />
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=github-compact&hide_border=true&area=true" />
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=LueWasHere&theme=github-compact&hide_border=true&area=true" />
 
 </div>
 
